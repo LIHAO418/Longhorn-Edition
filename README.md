@@ -2,6 +2,8 @@
 
 本仓库目前只提供 **Longhorn Edition** 系统镜像下载；源码、文档与开发记录已暂时移除。
 
+![Longhorn Edition 2026.6.0](https://github.com/LIHAO418/Longhorn-Edition/releases/download/v2026.6.0/cover_16x9_1920x1080.png)
+
 ## 下载 2026.6.0
 
 - 镜像：`LonghornEdition_2026.6.0_x64.iso`
